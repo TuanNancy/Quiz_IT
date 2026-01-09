@@ -112,7 +112,7 @@
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/Trungs0002/Techie.git
+git clone https://github.com/TuanNancy/Quiz_IT
 cd Techie
 ```
 
@@ -536,10 +536,6 @@ Contributions are welcome! Vui lòng:
 ## 📝 License
 
 This project is licensed under the ISC License.
-
-## 👨‍💻 Tác giả
-
-- **Trungs0002** - [GitHub](https://github.com/Trungs0002)
 
 ## 🙏 Acknowledgments
 
